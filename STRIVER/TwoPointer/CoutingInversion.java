@@ -47,7 +47,7 @@ public class CoutingInversion {
     }
 
     public static void main(String[] args) {
-        int[] arr = { 8, 4, 2, 1, 5, 3, 7, 6 };
+        int[] arr = { 10, 5, 2, 6, 1, 8, 3, -2 };
         System.out.println(new CoutingInversion().countInversions(arr));
     }
 }
